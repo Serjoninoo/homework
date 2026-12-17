@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<meta name="theme-color" content="#183d34" />
+		<meta
+			name="description"
+			content="Роспечать Уссурийск — концепция современного городского магазина печати, периодики и канцелярии."
+		/>
+		<title>Опрос жителей — Роспечать Уссурийск</title>
+		<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+		<link rel="stylesheet" href="css/styles.css" />
+	</head>
+	<body>
+		<header class="site-header">
+			<div class="container header-inner">
+				<a class="brand" href="index.html" aria-label="Роспечать — главная"
+					><img src="assets/logo.svg" alt="Роспечать Уссурийск"
+				/></a>
+				<button
+					class="menu-toggle"
+					aria-label="Открыть меню"
+					aria-expanded="false"
+				>
+					☰
+				</button>
+				<nav class="nav" aria-label="Основная навигация">
+					<a href="index.html">Главная</a><a href="about.html">О предприятии</a
+					><a href="catalog.html">Каталог</a
+					><a href="stores.html">Торговые точки</a
+					><a href="survey.html" aria-current="page">Опрос жителей</a
+					><a href="contacts.html">Контакты</a>
+				</nav>
+				<a class="btn btn-primary header-cta" href="stores.html"
+					>Найти магазин ↗</a
+				>
+			</div>
+		</header>
+		<main>
+			<section class="container page-intro">
+				<span class="eyebrow">Опрос жителей</span>
+				<h1>Помогите сделать<br />магазин удобнее.</h1>
+				<p class="lead">
+					Расскажите, что для вас важно: ассортимент, услуги, расположение и
+					сервис.
+				</p>
+			</section>
+			<section class="container survey-layout">
+				<div>
+					<h2>Ваш опыт помогает нам становиться лучше.</h2>
+					<p class="muted">
+						Опрос демонстрационный. После подключения серверной части ответы
+						можно будет сохранять и анализировать.
+					</p>
+				</div>
+				<form class="form-card" id="resident-survey">
+					<fieldset>
+						<legend>01 / ЧТО ВЫ ПОКУПАЕТЕ ЧАЩЕ?</legend>
+						<label class="choice"
+							><input type="radio" name="category" value="Периодика" required />
+							Газеты и журналы</label
+						>
+						<label class="choice"
+							><input type="radio" name="category" value="Канцелярия" />
+							Канцелярские товары</label
+						>
+						<label class="choice"
+							><input type="radio" name="category" value="Печать" /> Печать и
+							копирование</label
+						>
+						<label class="choice"
+							><input type="radio" name="category" value="Подарки" /> Открытки и
+							сувениры</label
+						>
+					</fieldset>
+					<fieldset>
+						<legend>02 / ЧЕГО ВАМ НЕ ХВАТАЕТ?</legend>
+						<textarea
+							name="suggestion"
+							placeholder="Ваш вариант ответа…"
+						></textarea>
+					</fieldset>
+					<button class="btn btn-primary" type="submit">
+						Отправить ответ ↗
+					</button>
+					<p class="form-note">
+						Ответ не покидает ваш браузер: форма пока не подключена к серверу.
+					</p>
+					<div class="form-success" role="status"></div>
+				</form>
+			</section>
+		</main>
+		<footer class="site-footer">
+			<div class="container">
+				<div class="footer-inner">
+					<div class="footer-brand">
+						<img src="assets/logo.svg" alt="Роспечать" />
+						<p>
+							Город рядом. Всё нужное — по пути.<br />Концепция сайта для
+							локальной торговой сети.
+						</p>
+					</div>
+					<div class="footer-links">
+						<a href="about.html">О предприятии</a
+						><a href="catalog.html">Каталог товаров</a
+						><a href="stores.html">Торговые точки</a
+						><a href="survey.html">Опрос жителей</a
+						><a href="contacts.html">Контакты</a>
+					</div>
+				</div>
+				<div class="footer-bottom">
+					© 2026 · Концептуальный макет. Сведения об адресах, ассортименте и
+					контактах требуют подтверждения.
+				</div>
+			</div>
+		</footer>
+		<script src="js/app.js"></script>
+	</body>
+</html>

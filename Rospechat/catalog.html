@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<meta name="theme-color" content="#183d34" />
+		<meta
+			name="description"
+			content="Роспечать Уссурийск — концепция современного городского магазина печати, периодики и канцелярии."
+		/>
+		<title>Каталог товаров — Роспечать Уссурийск</title>
+		<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+		<link rel="stylesheet" href="css/styles.css" />
+	</head>
+	<body>
+		<header class="site-header">
+			<div class="container header-inner">
+				<a class="brand" href="index.html" aria-label="Роспечать — главная"
+					><img src="assets/logo.svg" alt="Роспечать Уссурийск"
+				/></a>
+				<button
+					class="menu-toggle"
+					aria-label="Открыть меню"
+					aria-expanded="false"
+				>
+					☰
+				</button>
+				<nav class="nav" aria-label="Основная навигация">
+					<a href="index.html">Главная</a><a href="about.html">О предприятии</a
+					><a href="catalog.html" aria-current="page">Каталог</a
+					><a href="stores.html">Торговые точки</a
+					><a href="survey.html">Опрос жителей</a
+					><a href="contacts.html">Контакты</a>
+				</nav>
+				<a class="btn btn-primary header-cta" href="stores.html"
+					>Найти магазин ↗</a
+				>
+			</div>
+		</header>
+		<main>
+			<section class="container page-intro">
+				<span class="eyebrow">Каталог</span>
+				<h1>Полезное на каждый день.</h1>
+				<p class="lead">
+					Категории для быстрого знакомства с ассортиментом. Конкретные позиции,
+					цены и наличие уточняются.
+				</p>
+			</section>
+			<section class="container">
+				<div class="catalog-tools">
+					<input
+						id="catalog-search"
+						class="search-field"
+						type="search"
+						placeholder="Найти категорию или товар…"
+						aria-label="Поиск по каталогу"
+					/>
+					<div class="filter-row" aria-label="Фильтр категорий">
+						<button class="filter-btn active" data-filter="all">Все</button
+						><button class="filter-btn" data-filter="periodika">
+							Периодика</button
+						><button class="filter-btn" data-filter="stationery">
+							Канцелярия</button
+						><button class="filter-btn" data-filter="paper">Бумага</button
+						><button class="filter-btn" data-filter="print">Печать</button
+						><button class="filter-btn" data-filter="gifts">Подарки</button>
+					</div>
+				</div>
+				<div class="product-grid">
+					<article class="product-card" data-category="periodika">
+						<div class="product-art" aria-hidden="true">🗞️</div>
+						<h3>Газеты и журналы</h3>
+						<p>Периодические издания</p>
+					</article>
+					<article class="product-card" data-category="stationery">
+						<div class="product-art" aria-hidden="true">📓</div>
+						<h3>Тетради и блокноты</h3>
+						<p>Для учёбы и планов</p>
+					</article>
+					<article class="product-card" data-category="stationery">
+						<div class="product-art" aria-hidden="true">✏️</div>
+						<h3>Письменные принадлежности</h3>
+						<p>Ручки, карандаши, маркеры</p>
+					</article>
+					<article class="product-card" data-category="paper">
+						<div class="product-art" aria-hidden="true">📄</div>
+						<h3>Бумага и материалы</h3>
+						<p>Для печати и творчества</p>
+					</article>
+					<article class="product-card" data-category="print">
+						<div class="product-art" aria-hidden="true">🖨️</div>
+						<h3>Печать документов</h3>
+						<p>Информация об услуге</p>
+					</article>
+					<article class="product-card" data-category="gifts">
+						<div class="product-art" aria-hidden="true">💌</div>
+						<h3>Открытки и сувениры</h3>
+						<p>Небольшие знаки внимания</p>
+					</article>
+					<article class="product-card" data-category="paper">
+						<div class="product-art" aria-hidden="true">🗂️</div>
+						<h3>Папки и файлы</h3>
+						<p>Для хранения документов</p>
+					</article>
+					<article class="product-card" data-category="gifts">
+						<div class="product-art" aria-hidden="true">🎨</div>
+						<h3>Товары для творчества</h3>
+						<p>Материалы для идей</p>
+					</article>
+					<p class="empty-state" hidden>
+						Ничего не найдено. Попробуйте изменить запрос.
+					</p>
+				</div>
+			</section>
+		</main>
+		<footer class="site-footer">
+			<div class="container">
+				<div class="footer-inner">
+					<div class="footer-brand">
+						<img src="assets/logo.svg" alt="Роспечать" />
+						<p>
+							Город рядом. Всё нужное — по пути.<br />Концепция сайта для
+							локальной торговой сети.
+						</p>
+					</div>
+					<div class="footer-links">
+						<a href="about.html">О предприятии</a
+						><a href="catalog.html">Каталог товаров</a
+						><a href="stores.html">Торговые точки</a
+						><a href="survey.html">Опрос жителей</a
+						><a href="contacts.html">Контакты</a>
+					</div>
+				</div>
+				<div class="footer-bottom">
+					© 2026 · Концептуальный макет. Сведения об адресах, ассортименте и
+					контактах требуют подтверждения.
+				</div>
+			</div>
+		</footer>
+		<script src="js/app.js"></script>
+	</body>
+</html>
